@@ -1,0 +1,77 @@
+# 5. Building block view
+
+## Level 1: whole repository
+
+The repository root holds eight blocks. The blocks do not import each other. Each block is a set of standalone pages.
+
+```mermaid
+flowchart TD
+    root["Repository root"]
+    hi["HTML Introduction"]
+    js["JavaScript Introduction"]
+    dom["DOM lessons"]
+    api["API examples"]
+    proj["95+Projects"]
+    combo["Projects Using HTML CSS and JavaScript"]
+    aiub["AIUB lab tasks"]
+    vscode[".vscode editor settings"]
+    root -->|"contains"| hi
+    root -->|"contains"| js
+    root -->|"contains"| dom
+    root -->|"contains"| api
+    root -->|"contains"| proj
+    root -->|"contains"| combo
+    root -->|"contains"| aiub
+    root -->|"contains"| vscode
+```
+
+| Block | Responsibility | Source path |
+|-------|----------------|-------------|
+| HTML Introduction | One HTML page with a heading. It fetches GitHub user data with fetch and logs the result. | `HTML Introduction/index.html` |
+| JavaScript Introduction | JavaScript basics, grouped by day. | `JavaScript Introduction/Day 0/Intor_Basic.js` |
+| DOM lessons | Fourteen lessons on the DOM, events, async code, promises, objects and closures. | `DOM /01_All DOM selector/one.html` |
+| API examples | GET requests to public APIs. | `API /Get Request.html` |
+| 95+Projects | Two mini projects in their own folders. | `95+Projects/Project_1(Price Range Slider with Min-Max Input using HTML CSS and JavaScript)/script.js` and `95+Projects/Github Profile Search/script.js` |
+| Projects Using HTML CSS and JavaScript | One video player demo. | `Projects Using HTML CSS & JavaScript/Youtube VIdeo Play/index.html` |
+| AIUB lab tasks | University lab pages. `Lab Task 0` is a student registration form with text, email, password, radio, checkbox, select and textarea controls. `TASK 1` files are empty. | `AIUB/Lab Task 0/index.html` |
+| .vscode editor settings | Editor launch and settings files. Not app code. | `.vscode/launch.json` |
+| Root notes | Learner overview, short architecture note, agent instruction file, one console demo. | `README.md`, `ARCHITECTURE.md`, `CLAUDE.md`, `test.js` |
+
+## Level 2: JavaScript Introduction
+
+| Day | Source paths | Topics, from file names and content |
+|-----|--------------|-------------------------------------|
+| Day 0 | `JavaScript Introduction/Day 0/Intor_Basic.js` | Console output, `const`, `let`, `var`, types, coercion, comparison. |
+| Day 1 | `JavaScript Introduction/Day 1/DataTypes.js` | Data types. |
+| Day 2 | `JavaScript Introduction/Day 2/Math.js`, `JavaScript Introduction/Day 2/Dates.js` | `Math` and `Date` methods. |
+| Day 3 | `JavaScript Introduction/Day 3/01_array.js`, `JavaScript Introduction/Day 3/02_array.js`, `JavaScript Introduction/Day 3/03_object.js`, `JavaScript Introduction/Day 3/04_object.js` | Array methods, objects. |
+| Day 4 | `JavaScript Introduction/Day 4/04_function.js`, `JavaScript Introduction/Day 4/04_Arrow.js`, `JavaScript Introduction/Day 4/04_IIFE.js`, `JavaScript Introduction/Day 4/04_scops.js`, `JavaScript Introduction/Day 4/04_controlFlow.js`, `JavaScript Introduction/Day 4/04_iterations.js`, `JavaScript Introduction/Day 4/04_objectAPI.js` | Functions, arrow functions, IIFE, scope, control flow, loops, object APIs. |
+| Day 5 | `JavaScript Introduction/Day 5/01.js` | `for of`, `for in`, `Map`, `forEach`, `filter`. |
+
+## Level 2: DOM lessons
+
+| Lesson folder | Topic | Source path |
+|---------------|-------|-------------|
+| 01 | DOM selectors | `DOM /01_All DOM selector/one.html` |
+| 02 | Creating elements | `DOM /02_Create New Element/DOM.html` |
+| 03 | Editing and removing elements | `DOM /03_Edit And Remove DOM/index.html` |
+| 04 | Mini project 01 with three pages | `DOM /04_Projects_04/Project_01/main.html` |
+| 05 | Events | `DOM /05_Event/Events.html` |
+| 06 | Async code and timers | `DOM /06_Async Code/2 Project/01_index.html` |
+| 07 | API request and XMLHttpRequest | `DOM /07_API request and V8 engine/API_Request.html` |
+| 08 | Promises and fetch | `DOM /08_Promise on Javascript/promises.js` |
+| 09 | Object-oriented code | `DOM /09_OOP/oop.js` |
+| 10 | Prototypes | `DOM /10_Prototype/prototype.js` |
+| 11 | call, bind and classes | `DOM /11_CAll And Blind/call.js` |
+| 12 | Object property descriptors | `DOM /12_Now You know Objects/mathpi.js` |
+| 13 | Getters and setters | `DOM /13_Getters and setters/14_Lexical scope and closure/getter_setter.js` |
+| 14 | Lexical scope and closures | `DOM /14_Lixcal Schope and Closure/closure.html` |
+
+## Level 2: 95+Projects
+
+| Project | Files | Notes |
+|---------|-------|-------|
+| Price range slider | `95+Projects/Project_1(Price Range Slider with Min-Max Input using HTML CSS and JavaScript)/index.html`, `95+Projects/Project_1(Price Range Slider with Min-Max Input using HTML CSS and JavaScript)/script.js`, `95+Projects/Project_1(Price Range Slider with Min-Max Input using HTML CSS and JavaScript)/styple.css` | The HTML links a stylesheet named style.css, but the file is styple.css. See [11](11-risks-and-technical-debt.md). |
+| GitHub profile search | `95+Projects/Github Profile Search/index.html`, `95+Projects/Github Profile Search/script.js`, `95+Projects/Github Profile Search/style.css` | The script defines the API base URL only. |
+
+Related: [6. Runtime view](06-runtime-view.md), [12. Glossary](12-glossary.md).
