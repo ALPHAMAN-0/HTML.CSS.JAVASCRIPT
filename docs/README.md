@@ -1,28 +1,38 @@
-# Documentation index
+# HTML.CSS.JAVASCRIPT: documentation
 
-This folder holds the architecture documentation, the decision records and the requirements traceability matrix for the HTML.CSS.JAVASCRIPT repository. The repository is a collection of static HTML, CSS and JavaScript practice pages. The documents were reconstructed from the code on 2026-12-05.
+HTML.CSS.JAVASCRIPT is a public learning repository of static HTML, CSS and JavaScript pages: lessons, mini projects, lab pages and one video demo. Learners open the pages in a browser, and no server or build step is involved.
 
-## What each folder holds
+## The five pillars
 
-| Folder or file | Holds |
-|----------------|-------|
-| [architecture/](architecture/README.md) | arc42 architecture documentation, 12 sections (introduction, constraints, context, solution strategy, building blocks, runtime, deployment, crosscutting concepts, decisions, quality, risks, glossary) |
-| [adr/](adr/README.md) | Architecture decision records: the index, the blank template and the accepted decisions |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix: each requirement linked to its design, code, tests and status |
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context, containers, components, code | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement, design, code and test, and the gaps | [05-rtm](05-rtm/README.md) |
 
-## Existing notes outside this folder
+## Where to start
 
-The repository already has a few notes at its root. They are not copied into this folder.
+| You are... | Read |
+|------------|------|
+| New to the project | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md), especially its [gaps](05-rtm/README.md#gaps) |
+| Running the lessons | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md) |
 
-- [../README.md](../README.md) is the learner-facing overview and folder list.
-- [../ARCHITECTURE.md](../ARCHITECTURE.md) is a short architecture note with a directory map.
-- [../CLAUDE.md](../CLAUDE.md) is an instruction file for AI coding agents.
+## Other documentation
 
-## Docs as code
+These files were written by the project, not by this documentation. They are left as they are.
 
-- Docs live in the repository next to the code. They are Markdown files with Mermaid diagrams.
-- A change to the code that alters its structure, behaviour or requirements updates the matching doc in the same pull request.
-- A new architectural decision gets a new ADR in [adr/](adr/README.md). An accepted ADR is never rewritten. To change a decision, write a new ADR that supersedes it and mark the old one as superseded.
-- Every new requirement gets a row in the [traceability matrix](requirements/traceability-matrix.md).
-- Diagrams use Mermaid so that they render on GitHub and need no separate tool.
-- Each doc links to related docs with relative links.
+- [../README.md](../README.md): the learner-facing overview and folder list. Its folder list is out of date (see [RTM gaps](05-rtm/README.md#readme-claims-without-code)).
+- [../ARCHITECTURE.md](../ARCHITECTURE.md): a short architecture note with a directory map. It uses wiki links.
+- [../CLAUDE.md](../CLAUDE.md): an instruction file for AI coding agents.
+- Root folder notes, one per topic: [../API.md](../API.md), [../AIUB.md](../AIUB.md), [../DOM.md](../DOM.md), [../HTML_Introduction.md](../HTML_Introduction.md), [../JavaScript_Introduction.md](../JavaScript_Introduction.md), [../95+Projects.md](../95+Projects.md), [../Projects_Using_HTML_CSS_&_JavaScript.md](../Projects_Using_HTML_CSS_&_JavaScript.md). They use wiki links.
+- [../Instruction.md](../Instruction.md): a project instruction note.
+
+## Status
+
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `a23aacc` | Whole repository. Migrated from the 2026-12-05 layout to the five pillars. The code last changed in `d1fca60`. |
